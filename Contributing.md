@@ -22,7 +22,7 @@ There's no test runner, linter, or formatter configured by default. Don't invent
 
 ## Where the rules live
 
-- **Astro / TypeScript / DB conventions** — `CLAUDE.md` and `CONTRIBUTING.md` in the repo. CLAUDE.md is geared at AI assistants but reads fine as a contributor primer.
+- **Astro / TypeScript / DB conventions** — `CONTRIBUTING.md` in the repo.
 - **Database changes** — `src/db/schema.ts` is the source of truth. Run `npm run db:generate` to produce a migration; never hand-edit produced SQL files unless you know what you're doing (re-running generate will overwrite manual edits).
 - **HTML sanitization** — anything user-authored that becomes raw output must go through `sanitizeHtml()` in `src/lib/posts.ts`. The allowlist is in `src/lib/sanitize.ts`.
 
